@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WoundSight — Wound care, in focus</title>
+  <meta name="description" content="WoundSight launches inside your EHR and turns wound assessments into structured, standards-based data — calibrated photos, validated scores, and a complete healing record, written back as FHIR." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content="WoundSight — Wound care, in focus" />
+  <meta property="og:description" content="The EMR-native wound documentation platform. SMART on FHIR, calibrated capture, validated scores." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,480;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="shell nav-inner">
+      <a class="brand" href="#top" aria-label="WoundSight home">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+          <g fill="none" stroke-width="4.5" stroke-linecap="round">
+            <path d="M24 6 A18 18 0 0 1 39.6 15"  stroke="#E4572E"/>
+            <path d="M41.8 19 A18 18 0 0 1 39.6 33" stroke="#D14140"/>
+            <path d="M36.7 36.9 A18 18 0 0 1 24 42"  stroke="#C33149"/>
+            <path d="M19 41.3 A18 18 0 0 1 8.4 33"   stroke="#A63565"/>
+            <path d="M6.2 29 A18 18 0 0 1 8.4 15"    stroke="#8D3B72"/>
+            <path d="M11.3 11.1 A18 18 0 0 1 19 6.7" stroke="#4B3B8F"/>
+          </g>
+          <circle cx="24" cy="24" r="6.5" fill="#0E6E63"/>
+          <line x1="24" y1="21" x2="24" y2="27" stroke="#FAF7F2" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">Wound<span class="brand-accent">Sight</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#platform">Platform</a>
+        <a href="#how">How it works</a>
+        <a href="#technology">Technology</a>
+        <a href="#security">Security</a>
+      </nav>
+      <a class="btn btn-primary" href="mailto:hello@woundsight.ai?subject=WoundSight%20early%20access">Request early access</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <p class="eyebrow">SMART on FHIR · EMR-native · In development</p>
+      <h1>Wound care, <em>in focus.</em></h1>
+      <p class="lede">
+        WoundSight launches inside your EHR and turns wound assessments into
+        structured, standards-based data — calibrated photos, validated scores,
+        and a complete healing record, written back as FHIR. Not another PDF.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="mailto:hello@woundsight.ai?subject=WoundSight%20early%20access">Request early access</a>
+        <a class="btn btn-ghost btn-lg" href="#platform">See the platform</a>
+      </div>
+      <div class="spectrum-rule" role="presentation"></div>
+      <p class="hero-foot">Built for Epic first. EMR-agnostic by design — one open data model, every vendor.</p>
+    </section>
+
+    <section id="platform" class="shell section">
+      <h2>Documentation that behaves like data</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Lives in your EHR</h3>
+          <p>
+            One click from the chart. WoundSight opens with patient and
+            encounter context via SMART on FHIR, and writes assessments back as
+            discrete resources — SNOMED-coded diagnoses, LOINC measurement
+            panels, provenance for every signature. Your wound data stays
+            queryable, portable, and yours.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Measure with confidence</h3>
+          <p>
+            Photograph with any phone or tablet against a printable calibration
+            marker. WoundSight computes surface area automatically as a
+            documentation aid, strips hidden photo metadata, and keeps a
+            side-by-side visual timeline of every wound.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Assessments that add up</h3>
+          <p>
+            Pressure-injury staging, tissue composition, exudate, edges,
+            periwound and pain — plus PUSH&nbsp;3.0, Bates-Jensen and Braden
+            computed for you. Trend lines show healing or deterioration at a
+            glance, across every documented visit.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how" class="section band">
+      <div class="shell">
+        <h2>Three steps, zero re-typing</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Launch</h3>
+            <p>Open WoundSight from the patient's chart. Context arrives with you — no second login, no patient lookup.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Assess &amp; capture</h3>
+            <p>Place the wound on a body map, complete the structured assessment, photograph with the calibration marker.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Submit &amp; co-sign</h3>
+            <p>Discrete FHIR resources land in the chart with full authorship. A reviewer co-signs right from the record.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="technology" class="section dark">
+      <div class="shell">
+        <p class="eyebrow eyebrow-light">What's next</p>
+        <h2 class="light">Beyond the visible.</h2>
+        <p class="lede lede-light">
+          Our next chapter is a handheld near-infrared multispectral imaging
+          device — six wavelengths from deep red to invisible infrared,
+          engineered to reveal what the eye can't. In active development by the
+          Aethl engineering team.
+        </p>
+        <div class="spectrum-band" role="presentation">
+          <span>660</span><span>730</span><span>800</span><span>850</span><span>910</span><span>970&nbsp;nm</span>
+        </div>
+        <p class="disclaimer">
+          The WoundSight NIR imaging device is investigational and not
+          available for sale. Statements about technology in development do not
+          imply regulatory clearance or claims of clinical performance.
+        </p>
+      </div>
+    </section>
+
+    <section id="security" class="shell section">
+      <h2>Engineered under a medical-device quality system</h2>
+      <div class="cards cards-4">
+        <article class="card card-slim"><h3>HIPAA-ready architecture</h3><p>HIPAA-eligible cloud services under a signed BAA. Encryption in transit and at rest, customer-managed keys for imagery.</p></article>
+        <article class="card card-slim"><h3>Every access, audited</h3><p>An append-only audit trail records every read and write of protected health information — payloads never enter the logs.</p></article>
+        <article class="card card-slim"><h3>No surveillance</h3><p>No third-party analytics ever touch patient data. Photos are scrubbed of hidden metadata before they're stored.</p></article>
+        <article class="card card-slim"><h3>Quality from day one</h3><p>Design controls, ISO&nbsp;14971 risk management, and an IEC&nbsp;62304-aligned lifecycle — maintained in an audit-ready design history file.</p></article>
+      </div>
+    </section>
+
+    <section class="shell section cta-final">
+      <h2>Bring wound care into focus.</h2>
+      <p class="lede">Early-access partners shape the roadmap. Wound care teams and clinical informaticists welcome.</p>
+      <a class="btn btn-primary btn-lg" href="mailto:hello@woundsight.ai?subject=WoundSight%20early%20access">Request early access</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div>
+        <span class="brand-name brand-name-sm">Wound<span class="brand-accent">Sight</span></span>
+        <p class="footer-note">A product of Aethl. © 2026 Aethl. All rights reserved.</p>
+      </div>
+      <p class="footer-legal">
+        WoundSight is in development and not commercially available.
+        Measurements produced by WoundSight software are documentation aids and
+        are not intended for diagnosis. The WoundSight NIR imaging device is
+        investigational and not available for sale.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
